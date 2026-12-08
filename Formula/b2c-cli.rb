@@ -1,8 +1,8 @@
 class B2cCli < Formula
   desc "CLI tool for Salesforce Commerce Cloud B2C operations"
   homepage "https://github.com/SalesforceCommerceCloud/b2c-developer-tooling"
-  url "https://registry.npmjs.org/@salesforce/b2c-cli/-/b2c-cli-2.16.1.tgz"
-  sha256 "734c4830b1cb966a597e8072c1a85aef41b4741c74964bbff5778861575328ec"
+  url "https://registry.npmjs.org/@salesforce/b2c-cli/-/b2c-cli-2.17.0.tgz"
+  sha256 "b9267f0b83e80744c946a0fe83d0748400c603b266956f5e15a2d146192d68c0"
   license "Apache-2.0"
 
   livecheck do
